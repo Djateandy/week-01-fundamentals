@@ -1,3 +1,4 @@
+
 """Week 1 exercises: Python fundamentals.
 
 Complete each function below. Remove the `raise NotImplementedError`
@@ -6,61 +7,32 @@ line and write your code. Run the tests with:  python -m pytest
 
 
 def c_to_f(celsius):
-    """Convert Celsius to Fahrenheit and return the result.
-
-    Example: c_to_f(100) -> 212.0
-    """
-    # TODO
-    raise NotImplementedError
+    """Convert Celsius to Fahrenheit and return the result."""
+    return (celsius * 9 / 5) + 32
 
 
 def f_to_c(fahrenheit):
-    """Convert Fahrenheit to Celsius and return the result.
-
-    Example: f_to_c(32) -> 0.0
-    """
-    # TODO
-    raise NotImplementedError
+    """Convert Fahrenheit to Celsius and return the result."""
+    return (fahrenheit - 32) * 5 / 9
 
 
 def receipt_total(subtotal, tax_rate, tip_rate):
-    """Return the receipt total, rounded to 2 decimals.
-
-    Tax and tip are both calculated on the subtotal. Rates are decimals,
-    so 8% tax is 0.08 and a 15% tip is 0.15.
-
-    Example: receipt_total(100, 0.08, 0.15) -> 123.0
-    """
-    # TODO
-    raise NotImplementedError
+    """Return the receipt total, rounded to 2 decimals."""
+    total = subtotal + (subtotal * tax_rate) + (subtotal * tip_rate)
+    return round(total, 2)
 
 
 def initials(full_name):
-    """Return the initials of a full name, each followed by a dot.
-
-    Use the first letter of each word, in upper case.
-
-    Example: initials("Rene Kouakou") -> "R.K."
-    """
-    # TODO
-    raise NotImplementedError
+    """Return the initials of a full name, each followed by a dot."""
+    return "".join(word[0].upper() + "." for word in full_name.split())
 
 
 def reverse_word(word):
-    """Return the word spelled backwards.
-
-    Example: reverse_word("python") -> "nohtyp"
-    """
-    # TODO
-    raise NotImplementedError
+    """Return the word spelled backwards."""
+    return word[::-1]
 
 
 def count_vowels(text):
-    """Return how many vowels (a, e, i, o, u) are in the text.
-
-    Upper-case and lower-case vowels both count.
-
-    Example: count_vowels("Hello") -> 2
-    """
-    # TODO
-    raise NotImplementedError
+    """Return how many vowels are in the text."""
+    vowels = "aeiouAEIOU"
+    return sum(1 for letter in text if letter in vowels)
